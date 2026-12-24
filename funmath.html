@@ -6,11 +6,16 @@
 <title>FunMath – Nischay</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="explorer.css">
 </head>
 <body>
 <canvas id="bg" aria-hidden="true"></canvas>
+
+<!-- Navigation panel: the three bars and the sliding panel -->
+<button id="menu" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="explorer"><span></span><span></span><span></span></button>
+<div id="explorer" role="dialog" aria-label="Navigation" aria-hidden="true"></div>
 <nav aria-label="Main">
   <a href="index.html">Home</a>
   <a href="papers.html">Papers</a>
@@ -28,5 +33,6 @@
   </ul>
 </main>
 <script src="intro.js"></script>
+<script src="explorer.js"></script>
 </body>
 </html>

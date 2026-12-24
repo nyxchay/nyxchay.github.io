@@ -6,11 +6,16 @@
 <title>Papers – Nischay</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+a href="papers.html">Papers</a>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="explorer.css">
 </head>
 <body>
 <canvas id="bg" aria-hidden="true"></canvas>
+
+<!-- Navigation panel: the three bars and the sliding panel -->
+<button id="menu" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="explorer"><span></span><span></span><span></span></button>
+<div id="explorer" role="dialog" aria-label="Navigation" aria-hidden="true"></div>
 <nav aria-label="Main">
   <a href="index.html">Home</a>
   <a href="papers.html" aria-current="page">Papers</a>
@@ -22,11 +27,12 @@
   <h1>Papers</h1>
   <p>Write-ups, notes and anything with a proof in it.</p>
   <ul>
-    <li>Paper title 1<span>One line on what it proves or explains.</span></li>
+    <li><span style="font-size: 1.7rem;">Market Efficiency and Liquidity Dynamics in Indian Equity Indices A Multi-Frequency Analysis</span><span>This study evaluates the weak-form market efficiency and liquidity dynamics of India's benchmark indices (Nifty 50, Nifty 100, and Nifty 200) from January 2016 to December 2024 using variance ratio tests and the Roll model. The findings show that Indian large-cap equities are weak-form efficient with no statistically significant deviations from a random walk, though minor momentum and mean reversion patterns exist. The research also uncovers significant limitations in the Roll model for estimating liquidity during market crises like COVID-19 and across lower frequencies. Ultimately, the study concludes that short-term trading strategies are ineffective due to noise and transaction costs, and it recommends that future researchers use tick-level data and alternative liquidity proxies.</span></li>
     <li>Paper title 2<span>One line on what it proves or explains.</span></li>
     <li>Paper title 3<span>One line on what it proves or explains.</span></li>
   </ul>
 </main>
 <script src="intro.js"></script>
+<script src="explorer.js"></script>
 </body>
 </html>
