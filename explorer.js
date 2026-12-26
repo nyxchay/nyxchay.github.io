@@ -3,10 +3,10 @@
    Folder = has "kids". File = has "href" (use '#' until you have the link) and t: page | pdf | txt */
 var TREE=[
 {name:'Home.html',href:'index.html',t:'page'},
-{name:'Papers',kids:[{name:'Papers.html',href:'papers.html',t:'page'},{name:'Paper title 1.pdf',href:'#',t:'pdf'},{name:'Paper title 2.pdf',href:'#',t:'pdf'}]},
-{name:'Projects',kids:[{name:'Projects.html',href:'projects.html',t:'page'},{name:'Project title 1.html',href:'#',t:'page'},{name:'Project title 2.html',href:'#',t:'page'}]},
-{name:'FunMath',kids:[{name:'FunMath.html',href:'funmath.html',t:'page'},{name:'Favourite puzzle 1.pdf',href:'#',t:'pdf'},{name:'Favourite puzzle 2.pdf',href:'#',t:'pdf'}]},
-{name:'Daily life',kids:[{name:'Daily life.html',href:'daily-life.html',t:'page'},{name:'Short post 1.txt',href:'#',t:'txt'},{name:'Short post 2.txt',href:'#',t:'txt'}]}
+{name:'Papers',href:'papers.html',kids:[{name:'Paper title 1.pdf',href:'#',t:'pdf'},{name:'Paper title 2.pdf',href:'#',t:'pdf'}]},
+{name:'Projects',href:'projects.html',kids:[{name:'Project title 1.html',href:'#',t:'page'},{name:'Project title 2.html',href:'#',t:'page'}]},
+{name:'Lectures',href:'funmath.html',kids:[{name:'Maths Olympiad lectures.html',href:'olympiad.html',t:'page'},{name:'Favourite puzzle 1.pdf',href:'#',t:'pdf'},{name:'Favourite puzzle 2.pdf',href:'#',t:'pdf'}]},
+{name:'Notes',href:'daily-life.html',kids:[{name:'Short post 1.txt',href:'#',t:'txt'},{name:'Short post 2.txt',href:'#',t:'txt'}]}
 ];
 var TITLE='Nischay';
 
@@ -42,7 +42,8 @@ if(has){var k=mk('div','xk'),inner=mk('div');k.appendChild(inner);g.appendChild(
 parent.appendChild(g);
 function set(o){g.classList.toggle('o',o);r.setAttribute('aria-expanded',o?'true':'false');ic.innerHTML=icon(n,o)}
 function toggle(){set(!g.classList.contains('o'))}
-r.onclick=function(){if(n.kids){if(has)toggle()}else openItem(n)};
+if(has)ch.onclick=function(e){e.stopPropagation();toggle()};
+r.onclick=function(){if(n.kids){if(n.href&&n.href!=='#'){location.href=n.href}else{toggle()}}else openItem(n)};
 r.onkeydown=function(e){var k=e.key,rs=rows(),i=rs.indexOf(r);
 if(k==='Enter'||k===' '){e.preventDefault();r.onclick()}
 else if(k==='ArrowRight'&&has&&!g.classList.contains('o')){e.preventDefault();set(true)}

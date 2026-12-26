@@ -23,7 +23,8 @@ transform:translateX(-102%);visibility:hidden;transition:transform .3s cubic-bez
 .xr:hover{background:rgba(255,255,255,.09)}
 .xr.sel{background:rgba(255,255,255,.17)}
 .xr.sel::before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:3px;border-radius:2px;background:#fff}
-.xch{display:grid;place-items:center;width:20px;height:20px;flex:none;color:#bbb;border-radius:3px}
+.xch{display:grid;place-items:center;width:20px;height:20px;flex:none;color:#bbb;border-radius:3px;cursor:pointer}
+.xch:not(.z):hover{background:rgba(255,255,255,.18)}
 .xch svg{transition:transform .2s}
 .xg.o>.xr .xch svg{transform:rotate(90deg)}
 .xch.z{visibility:hidden}
